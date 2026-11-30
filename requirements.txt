@@ -11,7 +11,7 @@ black
 ipykernel
 
 # 4. opencv
-opencv-python-headless
+opencv-contrib-python-headless==5.0.0.93
 
 # 5. skit-learn
 scikit-learn

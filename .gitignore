@@ -6,12 +6,13 @@ computer_vision/chap04_student/images/
 computer_vision/chap05_student/images/
 computer_vision/chap06_student/images/
 computer_vision/chap07_student/images/
-Assgn_clustering/
+assgn_face_alignment/
 
 # machine_learning
 /machine_learning/datasets
 /machine_learning/mnist_sample
 fr_dataset
+Assgn_clustering/
 
 # voice_engineering
 /voice_engineering_local
